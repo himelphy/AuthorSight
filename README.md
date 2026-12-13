@@ -1,6 +1,6 @@
-================================================================================
+
                         AUTHORSIGHT v1.0.0 — QUICK GUIDE
-================================================================================
+
 
 OVERVIEW
 AuthorSight is an open-source R Shiny application for author-level
@@ -39,9 +39,9 @@ MAIN TABS & EXPORTS
   data table, and attribution/license details.
 - Sidebar Excel Export: download a multi-sheet report (.xlsx).
 
-================================================================================
+
                         HOW TO USE THE SHINY APPLICATION
-================================================================================
+
 - Open the application "AuthorSight_1.0.0.R"
 - Download the template
 - Fill in the template Excel file from Google Scholar or any bibliographic database
